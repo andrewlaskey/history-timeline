@@ -80,5 +80,13 @@ export const states: DataPoint[] = [
     kind: Kind.RANGE,
     category: Category.POLITICAL,
     range: 623
+  },
+  {
+    label: 'Tikal',
+    link: 'https://en.wikipedia.org/wiki/Tikal',
+    kind: Kind.RANGE,
+    year: '1000 BCE',
+    range: 2000,
+    category: Category.POLITICAL
   }
 ];

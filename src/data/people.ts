@@ -168,5 +168,21 @@ export const people: DataPoint[] = [
     kind: Kind.RANGE,
     category: Category.PERSON,
     range: 25
-  }
+  },
+  {
+    label: 'Isaac Newton',
+    link: 'https://en.wikipedia.org/wiki/Isaac_Newton',
+    year: '1643 CE',
+    kind: Kind.RANGE,
+    category: Category.PERSON,
+    range: 84
+  },
+  {
+    label: 'Hildegard of Bingen',
+    link: 'https://en.wikipedia.org/wiki/Hildegard_of_Bingen',
+    year: '1098 CE',
+    kind: Kind.RANGE,
+    category: Category.PERSON,
+    range: 81
+  },
 ];

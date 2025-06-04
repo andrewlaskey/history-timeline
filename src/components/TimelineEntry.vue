@@ -123,10 +123,13 @@ onUpdated(() => {
 
     a {
       pointer-events: auto;
+      transition: transform 0.2s ease;
+      transform-origin: center;
 
       &:hover {
         z-index: 10;
         background: #151618c4;
+        transform: translateY(calc(-100% - 8px)) scale(1.2);
       }
     }
   }

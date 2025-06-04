@@ -121,4 +121,36 @@ export const ancient: DataPoint[] = [
         range: 3,
         category: Category.PERSON
     },
+    {
+        label: 'Oldest known domestic dog burial',
+        link: 'https://www.sciencedirect.com/science/article/abs/pii/S0305440318300049',
+        kind: Kind.EVENT,
+        year: '12223 BCE',
+        category: Category.ARCHEOLOGICAL,
+        visibleOnScale: [10, 50]
+    },
+    {
+        label: 'Laacher See',
+        link: 'https://en.wikipedia.org/wiki/Laacher_See',
+        kind: Kind.EVENT,
+        year: '10975 BCE',
+        category: Category.NATURE,
+        visibleOnScale: [10, 50]
+    },
+    {
+        label: 'White Sands footprints',
+        link: 'https://en.wikipedia.org/wiki/White_Sands_footprints',
+        kind: Kind.RANGE,
+        year: '20000 BCE',
+        range: 2000,
+        category: Category.ARCHEOLOGICAL
+    },
+    {
+        label: 'Clovis Culture',
+        link: 'https://en.wikipedia.org/wiki/Clovis_culture',
+        kind: Kind.RANGE,
+        year: '11025 BCE',
+        range: 300,
+        category: Category.ARCHEOLOGICAL
+    }
 ];
