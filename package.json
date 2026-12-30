@@ -11,13 +11,16 @@
     "@braks/revue-draggable": "^0.5.1",
     "gsap": "^3.12.7",
     "sass": "^1.85.1",
-    "vue": "^3.5.13"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@types/gsap": "^3.0.0",
-    "@vitejs/plugin-vue": "^5.2.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "typescript": "^5.8.2",
-    "vite": "^6.2.1",
-    "vue-tsc": "^2.2.8"
+    "vite": "^8.4.6",
+    "vue-tsc": "^3.4.5"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
